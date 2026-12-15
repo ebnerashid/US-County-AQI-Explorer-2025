@@ -93,9 +93,13 @@ The project uses publicly available datasets from the U.S. EPA, U.S. Census Bure
 Python libraries used include Pandas, NumPy, Plotly, Scikit-learn, Joblib, and Streamlit. Additional references are provided in the final project report.
 
 ## AI Use Disclosure
+
 AI Tool Used: ChatGPT (GPT-6).
-Purpose of Use: AI was used to assist with Python coding, debugging, data processing assistance, Streamlit development assistance and improvements, project documentation.
+
+Purpose of Use: AI was used to assist with Python coding, debugging, data processing assistance, Streamlit development assistance and improvements, and github documentation.
+
 Representative Tasks: Data analysis and implementation and improvements of interactive application features.
+
 Verification and Modification: The suggested code and outputs were tested and reviewed. Unnecessary analytical steps were excluded, and code and visualization features were modified according to project requirements.
 My Contribution: I selected the research question and datasets, made methodological decisions, performed the analysis, interpreted the results, and finalized/wrote the project. 
 
