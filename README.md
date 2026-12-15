@@ -10,7 +10,7 @@ Researchers, students, and individuals interested in exploring regional air qual
 ## Research Question
 To what extent can population density, establishment density, and annual average temperature explain and predict county-level annual average AQI?
 
-## Data Sources
+## Data Sources (clickable links are included in the report)
 
 U.S. EPA — Daily County AQI
 
