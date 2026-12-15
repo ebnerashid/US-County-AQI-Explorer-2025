@@ -101,6 +101,7 @@ Purpose of Use: AI was used to assist with Python coding, debugging, data proces
 Representative Tasks: Data analysis and implementation and improvements of interactive application features.
 
 Verification and Modification: The suggested code and outputs were tested and reviewed. Unnecessary analytical steps were excluded, and code and visualization features were modified according to project requirements.
+
 My Contribution: I selected the research question and datasets, made methodological decisions, performed the analysis, interpreted the results, and finalized/wrote the project. 
 
 ## Author
