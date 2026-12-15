@@ -54,17 +54,11 @@ Clone the repository:
 
 git clone https://github.com/ebnerashid/US-County-AQI-Explorer-2025.git
 
-Navigate to the project directory:
+Navigate to the project directory: `cd US-County-AQI-Explorer-2025`
 
-cd US-County-AQI-Explorer-2025
+Install the required dependencies: `pip install -r requirements.txt`
 
-Install the required dependencies:
-
-pip install -r requirements.txt
-
-Run the application:
-
-streamlit run app.py
+Run the application: `streamlit run app.py`
 
 ## Repository Contents
 
