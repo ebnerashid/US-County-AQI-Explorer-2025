@@ -47,3 +47,61 @@ Model evaluation using an 80:20 training-testing split, R² and RMSE
 The interactive application allows users to explore county-level information, geographical distributions, statistical relationships, model performance, and annual average AQI estimates.
 
 Live application: https://us-county-aqi-explorer-2025.streamlit.app/
+
+## Installation and Run Instructions
+
+Clone the repository:
+
+git clone https://github.com/ebnerashid/US-County-AQI-Explorer-2025.git
+
+Navigate to the project directory:
+
+cd US-County-AQI-Explorer-2025
+
+Install the required dependencies:
+
+pip install -r requirements.txt
+
+Run the application:
+
+streamlit run app.py
+
+## Repository Contents
+
+app.py — Streamlit application code
+
+Model_US_AQI_Analysis_2025.ipynb — Analysis and predictive modeling notebook
+
+US_Master_Dataset_2025.csv — Integrated master dataset
+
+US_AQI_Analysis_Dataset_2025.csv — Filtered analytical dataset
+
+US_AQI_Polynomial_Model_2025.pkl — Selected predictive model
+
+US_Model_Comparison_2025.csv — Model evaluation results
+
+requirements.txt — Application dependencies
+
+PNG files — Analytical figures and geographical visualizations
+
+Final_Project_Report.pdf — Final written report
+
+AI_Use_Disclosure.pdf — Generative AI-use disclosure
+
+## Limitations
+
+The predictive models demonstrated limited predictive capability, with testing R² values below 0.10. The application is intended for exploratory purposes rather than reliable air quality forecasting or health-related decisions.
+
+## References and Acknowledgements
+
+The project uses publicly available datasets from the U.S. EPA, U.S. Census Bureau, BLS, and NOAA.
+
+Python libraries used include Pandas, NumPy, Plotly, Scikit-learn, Joblib, and Streamlit. Additional references are provided in the final project report.
+
+Generative AI assistance is documented separately in the AI-use disclosure.
+
+## Author
+
+Ebne Rashid
+Michigan State University
+CMSE 830 — Fall 2026
